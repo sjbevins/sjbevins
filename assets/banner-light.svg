@@ -1,18 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="232" viewBox="0 0 960 232" role="img" aria-label="Samuel Bevins — Theoretical Physics PhD Candidate at William and Mary">
-  <title>Samuel Bevins — Quantum Error Correction, Stabilizer Dynamics, Lean 4 Verification, Graph Cohomology</title>
-  <!-- Architectural Canvas & Panels -->
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="232" viewBox="0 0 960 232" role="img" aria-label="Samuel Bevins — PhD Candidate in Quantum Information Theory at William and Mary">
+  <title>Samuel Bevins — Quantum Information Theory &amp; Quantum Error Correction</title>
   <rect x="0.5" y="0.5" width="959" height="231" fill="#F4F2EE" stroke="#D6D2CA" stroke-width="1" />
   <rect x="640" y="1" width="319" height="230" fill="#EAE7E1" />
   <line x1="640" y1="0" x2="640" y2="232" stroke="#D6D2CA" stroke-width="1" />
-  <!-- Signature Left Accent Rule -->
   <rect x="1" y="1" width="3" height="230" fill="#E04332" />
 
-  <!-- Right-Panel Instrument Coordinate Crosshair -->
   <line x1="800.0" y1="32" x2="800.0" y2="194" stroke="#D6D2CA" stroke-width="1" stroke-dasharray="2 4" />
   <line x1="668" y1="113.0" x2="932" y2="113.0" stroke="#D6D2CA" stroke-width="1" stroke-dasharray="2 4" />
   <circle cx="800.0" cy="113.0" r="67.0" fill="none" stroke="#D6D2CA" stroke-width="1" stroke-dasharray="1 4" />
 
-  <!-- Circulant C(16, {1,2}) + Small-World Rewired Shortcuts -->
   <g id="circulant-graph">
     <path d="M 825.64 51.10 Q 836.77 76.23 861.90 87.36" fill="none" stroke="#2B6CA3" stroke-width="1.05" stroke-opacity="0.36" />
     <path d="M 847.38 65.62 Q 848.04 93.10 867.00 113.00" fill="none" stroke="#2B6CA3" stroke-width="1.05" stroke-opacity="0.36" />
@@ -70,30 +66,26 @@
     <circle cx="774.36" cy="51.10" r="2.6" fill="#EAE7E1" stroke="#5C5955" stroke-width="1.25" />
   </g>
 
-  <!-- Right-Panel Instrument Micro-Labels -->
-  <text x="656" y="23" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1.2" fill="#8C8780">INSTRUMENT · 01</text>
+  <text x="656" y="23" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1.2" fill="#8C8780">SMALL-WORLD GRAPH</text>
   <text x="944" y="23" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="0.8" fill="#E04332">β &gt; 0</text>
   <line x1="640" y1="202" x2="959" y2="202" stroke="#D6D2CA" stroke-width="1" />
-  <text x="800" y="220" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1.0" fill="#8C8780">C(16, &#123;1, 2&#125;) · O(log N) SCRAMBLING</text>
+  <text x="800" y="220" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1.0" fill="#8C8780">C(16, &#123;1, 2&#125;) · MONITORED CLIFFORD</text>
 
-  <!-- Left Editorial Header -->
   <text x="34" y="38" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.8" fill="#8C8780">WILLIAM &amp; MARY · DEPARTMENT OF PHYSICS · SJBEVINS.COM</text>
   <text x="34" y="88" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="600" letter-spacing="-0.8" fill="#1C1B1A">Samuel Bevins</text>
-  <text x="34" y="116" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#5C5955">Theoretical Physics PhD Candidate · Quantum Error Correction &amp; Formal Math</text>
+  <text x="34" y="116" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#5C5955">PhD Candidate in Quantum Information Theory · Quantum Error Correction</text>
 
-  <!-- Hairline Divider Above Pillars -->
   <line x1="34" y1="138" x2="606" y2="138" stroke="#D6D2CA" stroke-width="1" />
 
-  <!-- 2x2 Indexed Research Pillars -->
   <text x="34" y="166" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#E04332">01</text>
-  <text x="58" y="166" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#1C1B1A">Stabilizer &amp; qLDPC Codes</text>
+  <text x="58" y="166" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#1C1B1A">Quantum Error Correction</text>
 
   <text x="330" y="166" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#E04332">02</text>
   <text x="354" y="166" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#1C1B1A">Monitored Clifford Dynamics</text>
 
   <text x="34" y="196" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#E04332">03</text>
-  <text x="58" y="196" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#1C1B1A">Lean 4 Formal Verification</text>
+  <text x="58" y="196" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#1C1B1A">Stabilizer &amp; qLDPC Codes</text>
 
   <text x="330" y="196" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#E04332">04</text>
-  <text x="354" y="196" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#1C1B1A">Graph Nilmanifold Cohomology</text>
+  <text x="354" y="196" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#1C1B1A">Lie Algebra Cohomology</text>
 </svg>
